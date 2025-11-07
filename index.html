@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="app">
+        <header class="topbar">
+            <h1>Weather</h1>
+            <div class="controls">
+                <form id="search-form" autocomplete="off">
+                    <input id="city-input" type="text" placeholder="Search city (e.g., Paris)" aria-label="City" required />
+                    <button type="submit">Search</button>
+                </form>
+                <button id="geo-btn" title="Use my location">📍</button>
+                <div class="toggle">
+                    <label>
+            <input type="checkbox" id="unit-toggle" />
+            <span id="unit-label">°C</span>
+          </label>
+                </div>
+            </div>
+        </header>
+
+        <section id="status" class="status hidden"></section>
+
+        <section id="card" class="card hidden">
+            <div class="card-header">
+                <h2 id="location">—</h2>
+                <p id="updated">—</p>
+            </div>
+            <div class="card-body">
+                <div class="temp-row">
+                    <img id="icon" alt="Weather icon" />
+                    <div>
+                        <div id="temp" class="temp">—</div>
+                        <div id="desc" class="desc">—</div>
+                    </div>
+                </div>
+                <div class="meta-grid">
+                    <div><span>Feels like</span><strong id="feels">—</strong></div>
+                    <div><span>Humidity</span><strong id="humidity">—</strong></div>
+                    <div><span>Wind</span><strong id="wind">—</strong></div>
+                    <div><span>Pressure</span><strong id="pressure">—</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <small>
+        Data by <a href="https://openweathermap.org/api" target="_blank" rel="noreferrer">OpenWeatherMap</a>
+      </small>
+        </footer>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
